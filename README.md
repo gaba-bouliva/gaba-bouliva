@@ -1,57 +1,71 @@
 # 👋 Hi, I'm Gaba Bouliva Ndang
 
-I'm a Software Developer based in Italy with 5+ years of experience building scalable, cloud-native applications using Go and Vue.js. I specialize in backend development with Go (Gin/Fiber) and frontend development with Vue.js, coupled with experience deploying and maintaining applications in cloud environments (AWS, Docker, Kubernetes).
+I’m a **T-shaped Full-Stack Developer** with 5+ years of experience building **high-performance, scalable, cloud-native applications**. My core depth is in **Vue.js (Vue 2 & Vue 3) with Pinia & Vuex**, and I’m expanding my breadth in **backend development and cloud-native architectures** to deliver **end-to-end product solutions**.  
 
-I love solving real-world problems through clean, efficient code and collaborating with teams to ship high-quality software.
+I’m passionate about **shipping impactful software quickly**, solving real-world problems, and sharing knowledge or mentoring less experienced developers.
 
 ---
 
 ## 🧠 About Me
-- 🔭 Currently working at Sorint.lab on **Agile ERP/CRM and E-commerce platforms** using **Vue.js** and **Go**.
-- 🌱 Learning more about **advanced Kubernetes patterns** and **Vue 3 ecosystem**.
-- 👯 Open to collaborate on **Go, Vue.js, or JavaScript** open-source or freelance projects.
-- 🎓 Certified Kubernetes Application Developer (CKAD)
+- 🔭 Currently working at **Sorint.lab**, contributing to **Agile ERP/CRM and e-commerce platforms** using **Vue.js, Pinia, and Go**.
+- 🌱 Learning and experimenting with **FastAPI, advanced Kubernetes patterns**, and the **Vue 3 ecosystem**.
+- 👯 Open to collaborating on **full-stack, Go, Vue.js, or cloud-native projects**.
+- 🎓 Certified Kubernetes Application Developer (**CKAD**)
 - 📫 Reach me at: **gaba.bouliva@gmail.com**
+- 🔗 GitHub: [github.com/gaba-bouliva](https://github.com/gaba-bouliva)
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages:**  
-Go, JavaScript (ES6+), TypeScript, Python, PHP
-
 **Frontend:**  
-Vue.js, Vuex, Vuetify, HTML5, CSS3, Bootstrap, React
+Vue.js (Vue 2 & Vue 3), Pinia, Vuex, Vue Router, Tailwind CSS, Vuetify, HTML5, CSS3, Bootstrap, React  
 
 **Backend:**  
-Go (Gin, Fiber), Node.js, Django, Laravel
+Go (Gin, Fiber), Python (FastAPI, Django), Node.js, Laravel  
 
 **Databases:**  
-PostgreSQL, MySQL, MongoDB, Redis
+PostgreSQL, MySQL, MongoDB, Redis  
 
 **Cloud & DevOps:**  
-Docker, Kubernetes, AWS (Lambda, EC2, S3, CloudWatch), CI/CD
+Docker, Kubernetes, AWS (Lambda, EC2, S3, CloudWatch), CI/CD pipelines  
 
-**Testing:**  
-Go test, Jest
+**Testing & Quality:**  
+Jest, Vitest, Cypress, Go test  
 
 ---
 
-## 📌 Featured Projects
+## 📌 Key Achievements
+- **Vue 2 → Vue 3 + Pinia migration** at Sorint.lab: **~10× faster build times**, improved maintainability, and enhanced team productivity.  
+- Delivered **full-stack solutions** for ERP/CRM, e-commerce, and fintech applications.  
+- Designed and deployed **cloud-native microservices**, integrating backend APIs, observability, and CI/CD pipelines.  
 
-### 🔹 [Responsive JavaScript Weather App](https://gaba-bouliva-weather-app.netlify.app)
-A frontend weather app built with Vue.js that consumes weather APIs and features dynamic UI updates.
+---
 
-### 🔹 [Gator CLI App](https://github.com/gaba-bouliva/gator)
-Command-line tool built in Go for aggregating and managing RSS feeds. Demonstrates use of Go standard library and CLI UX.
+## ⚡ Featured Projects
 
-### 🔹 [Movie REST API (Go)](https://github.com/gaba-bouliva/movie-api)
-A Go-based REST API for managing movie data — includes routes, middleware, database integration, and tests.
+### 🔹 [Responsive JavaScript Weather App](https://gaba-bouliva-weather-app.netlify.app)  
+A **Vue.js frontend** app consuming weather APIs with dynamic UI updates and responsive design.
 
+### 🔹 [Gator CLI App](https://github.com/gaba-bouliva/gator)  
+Command-line tool built in **Go** for aggregating and managing RSS feeds — showcases **Go standard library, CLI UX, and clean code**.
 
-More on my GitHub!
+### 🔹 [Movie REST API (Go)](https://github.com/gaba-bouliva/movie-api)  
+A **Go-based REST API** with routes, middleware, database integration, and automated tests — demonstrates **backend and API development skills**.
+
+### 🔹 [Library App (Vue.js)](https://github.com/gaba-bouliva/library)  
+Full-stack app built with **Vue.js** for frontend and **Go backend** for managing books, showing end-to-end product delivery.
+
+---
+
+## 💡 My Approach
+I focus on:
+- Writing **clean, maintainable code**  
+- Building **reusable, testable components**  
+- Delivering **full-stack solutions quickly**  
+- Optimizing for **performance, scalability, and team efficiency**
 
 ---
 
 ## ⚡ Fun Fact
-I enjoy writing Go code more than any other language — but I’ve worked with JavaScript, Python, and PHP too. Also, I’m always on the hunt for the next cool project to learn from.
+I enjoy **building Vue.js frontends** and **experimenting with backend systems** in Go and Python. I’m always exploring ways to **ship high-quality software faster**, and I love learning from real-world projects.
