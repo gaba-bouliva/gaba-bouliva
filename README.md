@@ -53,8 +53,8 @@ Command-line tool built in **Go** for aggregating and managing RSS feeds — sho
 ### 🔹 [Movie REST API (Go)](https://github.com/gaba-bouliva/movie-api)  
 A **Go-based REST API** with routes, middleware, database integration, and automated tests — demonstrates **backend and API development skills**.
 
-### 🔹 [Library App (Vue.js)](https://github.com/gaba-bouliva/library)  
-Full-stack app built with **Vue.js** for frontend and **Go backend** for managing books, showing end-to-end product delivery.
+### 🔹 [Library App](https://github.com/gaba-bouliva/library)  
+JavaScript HTML & CSS app built for managing books, showing end-to-end product delivery.
 
 ---
 
