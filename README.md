@@ -13,6 +13,7 @@ I’m passionate about **shipping impactful software quickly**, solving real-wor
 - 🎓 Certified Kubernetes Application Developer (**CKAD**)
 - 📫 Reach me at: **gaba.bouliva@gmail.com**
 - 🔗 GitHub: [github.com/gaba-bouliva](https://github.com/gaba-bouliva)
+- 🌐 Website: [app.bouli.dev](https://app.bouli.dev)
 
 ---
 
