@@ -28,6 +28,9 @@ Python (FastAPI)
 **Databases:**  
 PostgreSQL, MySQL, MongoDB
 
+**Caching**
+Redis
+
 **Cloud & DevOps:**  
 Docker, Kubernetes, AWS (Lambda, EC2, S3, CloudWatch), CI/CD pipelines  
 
