@@ -23,7 +23,7 @@ I’m passionate about **shipping impactful software quickly**, solving real-wor
 Vue.js (Vue 2 & Vue 3), Pinia, Vuex, Vue Router, Tailwind CSS, Vuetify, HTML5, CSS3, Bootstrap, React  
 
 **Backend:**  
-Python (FastAPI) 
+Python (FastAPI), Go (Gin), PHP (Laravel)
 
 **Databases:**  
 PostgreSQL, MySQL, MongoDB
