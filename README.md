@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Gaba Bouliva Ndang
 
-I’m a **Full-Stack Developer** with 6+ years of experience building **high-performance, scalable, cloud-native applications**. My core depth is in **JavaScript Vue.js (Vue 2 & Vue 3) with Pinia & Vuex**, and I’m expanding my breadth in **backend development and cloud-native architectures** to deliver **end-to-end product solutions**.  
+I’m a **Sofware Product Engineer** with 6+ years of experience building **fast, scalable and maintainable software applications**. My core depth is in **JavaScript Vue.js (Vue 2 & Vue 3) with Pinia & Vuex**, and I’m expanding my breadth in **backend development and cloud-native architectures** to deliver **end-to-end user-centric software solutions**.  
 
 I’m passionate about **shipping impactful software quickly**, solving real-world problems, and sharing knowledge or mentoring less experienced developers.
 
@@ -23,10 +23,10 @@ I’m passionate about **shipping impactful software quickly**, solving real-wor
 Vue.js (Vue 2 & Vue 3), Pinia, Vuex, Vue Router, Tailwind CSS, Vuetify, HTML5, CSS3, Bootstrap, React  
 
 **Backend:**  
-Go (Gin, Fiber), Python (FastAPI, Django), Node.js, Laravel  
+Python (FastAPI) 
 
 **Databases:**  
-PostgreSQL, MySQL, MongoDB, Redis  
+PostgreSQL, MySQL, MongoDB
 
 **Cloud & DevOps:**  
 Docker, Kubernetes, AWS (Lambda, EC2, S3, CloudWatch), CI/CD pipelines  
